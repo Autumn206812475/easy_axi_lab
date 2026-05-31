@@ -67,5 +67,9 @@ module handshake_checker #(
             end
         end
     end
+    initial begin
+    $dumpfile("wave.vcd");  // 导出的波形文件名
+    $dumpvars(0, tb_top);   // 导出tb_top所有信号
+end
 
 endmodule

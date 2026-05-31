@@ -300,6 +300,7 @@ module tb_top;
 
         if ($test$plusargs("DUMP")) begin
             $dumpfile("build/wave.vcd");
+            
             $dumpvars(0, tb_top);
         end
 

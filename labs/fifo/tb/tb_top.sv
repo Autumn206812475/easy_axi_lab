@@ -1,6 +1,6 @@
 // Sync FIFO Testbench
-//   vvp build/sim +TC=N    跑第 N 个 case (1..5)
-//   输出 TEST_RESULT: PASS 或 TEST_RESULT: FAIL <reason>
+//   vvp build/sim +TC=N    跑第 N �? case (1..5)
+//   输出 TEST_RESULT: PASS �? TEST_RESULT: FAIL <reason>
 
 `timescale 1ns/1ps
 
